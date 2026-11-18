@@ -11,6 +11,10 @@
 
 Dai B., Li T., Cao J., Zhao X., Jiang Y., Shi L., Wei J. "CD4⁺ T-cell subsets are associated with chronic stress effects in newly diagnosed anxiety disorders." *Neurobiology of Stress* 2024; 31: 100661. [doi:10.1016/j.ynstr.2024.100661](https://doi.org/10.1016/j.ynstr.2024.100661) · [Europe PMC](https://europepmc.org/article/PMC/PMC11279324).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 `mmc4.xls` ("Multimedia component 4") has one sheet: 56 rows, AD1 to AD28 (anxiety patients) and HC1 to HC28 (healthy controls), and 50 columns of CD4⁺ T-cell subset percentages, named as in the file (`TIGIT+PD1-Treg`, `CD38+HLADR+Th`, and so on). `mmc4_sheet1.csv` is the sheet transcribed with every value kept as stored. The paper does not say which supplementary file is which. The nearest description is in Results, section 3.2: "identify 44 different CD4+T cell subsets" (Supplementary Table 2).
@@ -183,7 +187,3 @@ cd rngdetect_replay_kit && python replay.py && octave --no-gui --quiet replay.m
 ```
 
 **Funding stated** (Funding). "This study was supported by the STI2030-Major Projects (grant no. 2021ZD0202001) and the National High-Level Hospital Clinical Research Fund (grant no. 2022-PUMCH-B-093)."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
