@@ -32,6 +32,8 @@ The TIGIT and PD-1 Treg subsets are not in Table 2, which lists the 13 subsets t
 The 18 rows, taken in the order HC11, HC12 to HC26, HC10, HC28, hold these draws of NumPy's legacy generator (`np.random.seed`, i.e. `RandomState`):
 
 ```python
+import numpy as np
+
 np.random.seed(42)
 a = np.random.normal(54.93, 9.76, 32)[14:]    # TIGIT+PD1-Treg      (18 values)
 c = np.random.uniform(0.44, 1.84, 18)         # TIGIT-PD1+Treg      (next 18 numbers of the same stream)
